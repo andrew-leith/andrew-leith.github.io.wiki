@@ -14,6 +14,6 @@ To install R packages on Windows using RStudio, it is necessary to run RStudio a
 For some reason, R's conda recipe does not include necessary compilers as part of its run dependency list. 
  Thus, before opening R, run:
 ```
-conda install clangxx_osx-64x
+conda install clangxx_osx-64
 ```
 
