@@ -1,9 +1,11 @@
-This is a new page for the github wiki.
+Frequently Asked Questions
+==========================
 
-Title
-=====
+# H1
 
-Body text
+## H2
+
+### H3
 
 
 [Link](https://github.com/andrew-leith/andrew-leith.github.io/wiki) to homepage.
