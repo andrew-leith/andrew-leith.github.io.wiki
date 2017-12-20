@@ -17,4 +17,4 @@ For some reason, R's conda recipe does not include necessary compilers as part o
 conda install clangxx_osx-64
 ```
 
-This one additional command should prevent the entire cascade of errors that results.
+This one additional command should prevent the entire cascade of errors that results, which is only so long because it is a monotonically increasing number of unmet dependency errors.
