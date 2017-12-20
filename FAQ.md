@@ -9,7 +9,7 @@ An empty file called ".nojekyll" must be placed in the root directory of the Pag
 
 To install R packages on Windows using RStudio, it is necessary to run RStudio as an administrator (right click the icon and select 'Run as administrator').
 
-## R package installations fail catastrophically within an OSX conda environment
+## R (3.4.2) package installations fail catastrophically within an OSX conda environment
 
 For some reason, R's conda recipe does not include necessary compilers as part of its run dependency list. 
  Thus, before opening R, run:
