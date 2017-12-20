@@ -21,7 +21,7 @@ This one additional command should prevent the entire cascade of errors that res
 
 ## Conda recipe version specification
 
-To specify a version greater than or equal to a specific release, use the syntax:
+To specify a version greater than or equal to a specific release, use the syntax (e.g.):
 
 ```
     - ncurses >=5.9                 # [not win]
