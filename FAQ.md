@@ -1,11 +1,10 @@
 Frequently Asked Questions
 ==========================
 
-# H1
+## How can one use Sphinx to generate structured HTML for a Github Pages page when directories beginning with an underscore are ignored?
 
-## H2
+An empty file called ".nojekyll" must be placed in the root directory of the Pages page's repository.  If Pages is configured to use the /docs/ folder of a project as its repository, for example, '.nojekyll' must go in that directory and not in the root directory of the project itself.
 
-### H3
+## When running RStudio on Windows, it is impossible to install R packages, giving an error each time.  What can be done to allow the installation of packages?
 
-
-[Link](https://github.com/andrew-leith/andrew-leith.github.io/wiki) to homepage.
+To install R packages on Windows using RStudio, it is necessary to run RStudio as an administrator (right click the icon and select 'Run as administrator').
