@@ -18,3 +18,13 @@ conda install clangxx_osx-64
 ```
 
 This one additional command should prevent the entire cascade of errors that results, which is only so long because it is a monotonically increasing number of unmet dependency errors.
+
+## Conda recipe version specification
+
+To specify a version greater than or equal to a specific release, use the syntax:
+
+```
+    - ncurses >=5.9                 # [not win]
+```
+
+With a space before but not after the inequality.  A space after the inequality will result in the expression being unrecognized and the build consequently failing.
