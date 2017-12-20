@@ -27,4 +27,4 @@ To specify a version greater than or equal to a specific release, use the syntax
     - ncurses >=5.9                 # [not win]
 ```
 
-With a space before but not after the inequality.  A space after the inequality will result in the expression being unrecognized and the build consequently failing.
+with a space before but not after the inequality.  A space after the inequality will result in the expression being unrecognized and the build consequently failing.
