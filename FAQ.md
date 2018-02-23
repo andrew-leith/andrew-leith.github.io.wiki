@@ -28,3 +28,14 @@ To specify a version greater than or equal to a specific release, use the syntax
 ```
 
 with a space before but not after the inequality.  A space after the inequality will result in the expression being unrecognized and the build consequently failing.
+
+## How does one implement Google Analytics in a Sphinx-generated Github Pages page (i.e. Jekyll disabled)?
+
+In the '_templates' subdirectory of the source directory, create a file entitled 'layout.html' and include the following code:
+
+```
+{% extends "!layout.html" %} 
+{% block extrahead %} 
+[Script pasted from the Google Analytics dashboard]
+{% endblock %}
+```
